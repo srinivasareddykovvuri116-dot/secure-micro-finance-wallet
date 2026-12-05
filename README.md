@@ -4,6 +4,14 @@ A full-stack financial wallet application built with **Spring Boot, React, and P
 
 The platform supports secure user authentication, wallet management, peer-to-peer transfers, transaction history, financial analytics, administrative controls, and audit logging.
 
+## Live Application
+
+**Frontend:** https://secure-micro-finance-wallet.vercel.app/
+
+**Backend API:** https://secure-micro-finance-wallet.onrender.com
+
+The application is deployed and its major features have been tested successfully.
+
 ## Architecture
 
 ### Application Architecture
@@ -34,7 +42,7 @@ The application follows a **modular monolith architecture**. The backend is cont
                | HTTPS / REST API
                v
        Spring Boot Backend
-             Render
+            Render
                |
                | JDBC / SSL
                v
@@ -47,22 +55,22 @@ The application follows a **modular monolith architecture**. The backend is cont
 
 ---
 
-## Live Deployment
+## Production Deployment
 
 | Component | Platform | Status |
 |---|---|---|
-| Frontend | Vercel | Deployment pending |
+| Frontend | Vercel | Live |
 | Backend API | Render | Live |
 | Database | Neon PostgreSQL | Connected |
 | Containerization | Docker | Configured |
+| SPA Routing | Vercel | Configured |
+| Production CORS | Render | Configured |
 
-**Backend URL:**  
-https://secure-micro-finance-wallet.onrender.com
+**Live Frontend:** https://secure-micro-finance-wallet.vercel.app/
 
-**Frontend URL:**  
-_To be added after Vercel deployment._
+**Backend URL:** https://secure-micro-finance-wallet.onrender.com
 
-The backend has been deployed successfully and verified with live registration, login, JWT authentication, and protected wallet API requests.
+The production application has been tested with registration, login, JWT authentication, wallet operations, transfers, transaction history, and administrative functionality.
 
 > Note: The Render free instance may spin down after inactivity. The first request after an idle period can take longer while the service starts.
 
@@ -285,6 +293,8 @@ npm run build
 
 Both completed successfully.
 
+The production application was also tested through its deployed frontend and backend.
+
 ---
 
 ## Project Structure
@@ -320,11 +330,17 @@ secure-micro-finance-wallet/
 │   │
 │   ├── Dockerfile
 │   ├── nginx.conf
+│   ├── vercel.json
 │   └── package.json
 │
 ├── docs/
 │   ├── architecture.png
-│   
+│   ├── admin.png
+│   ├── dashboard.png
+│   ├── login.png
+│   ├── transactions.png
+│   ├── transfer.png
+│   └── wallet.png
 │
 ├── Dockerfile
 ├── docker-compose.yml
