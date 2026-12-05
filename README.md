@@ -104,27 +104,27 @@ Important activities are recorded in an audit log, including:
 
 ### Login
 
-![Login](docs/screenshots/login.png)
+![Login](docs/login.png)
 
 ### Dashboard & Analytics
 
-![Dashboard](docs/screenshots/dashboard.png)
+![Dashboard](docs/dashboard.png)
 
 ### Wallet Management
 
-![Wallet](docs/screenshots/wallet.png)
+![Wallet](docs/wallet.png)
 
 ### Peer-to-Peer Transfer
 
-![Transfer](docs/screenshots/transfer.png)
+![Transfer](docs/transfer.png)
 
 ### Transaction History
 
-![Transaction History](docs/screenshots/transactions.png)
+![Transaction History](docs/transactions.png)
 
 ### Admin Dashboard
 
-![Admin Dashboard](docs/screenshots/admin.png)
+![Admin Dashboard](docs/admin.png)
 
 ---
 
