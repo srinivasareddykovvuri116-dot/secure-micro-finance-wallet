@@ -324,7 +324,7 @@ secure-micro-finance-wallet/
 │
 ├── docs/
 │   ├── architecture.png
-│   └── screenshots/
+│   
 │
 ├── Dockerfile
 ├── docker-compose.yml
